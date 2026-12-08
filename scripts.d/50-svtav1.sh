@@ -1,7 +1,7 @@
 #!/bin/bash
 
 SCRIPT_REPO="https://github.com/AOMediaCodec/SVT-AV1.git"
-SCRIPT_COMMIT="462771f87694e959cc1d3f9addde23d7015662e3"
+SCRIPT_COMMIT="6e501d7c7e978349eeab45a5c1d43a226395cd5b"
 
 ffbuild_enabled() {
     [[ $TARGET == win32 ]] && return -1
